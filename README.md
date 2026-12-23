@@ -1,18 +1,5 @@
 # Yela Jus
 
-Site de commande de Yela Jus. Le client remplit son panier et envoie sa commande par WhatsApp.
+Le site est maintenant sur https://yela-jus.github.io/ (dépôt `yela-jus/yela-jus.github.io`).
 
-## Modifier le site
-
-Tout se trouve dans `index.html`, sous le titre « À PERSONNALISER » :
-
-- `WHATSAPP` et `TELEPHONE` : numéro qui reçoit les commandes
-- `DATES` : dates de commande proposées
-- `JUS` et `PACKS` : noms, prix et descriptions (`dispo:false` affiche « Épuisé »)
-- `PAIEMENTS` : moyens de paiement
-
-Les photos sont dans le dossier `img`.
-
-## Mise en ligne
-
-Le site est fait pour GitHub Pages : Settings > Pages > Deploy from a branch > `main` > `/ (root)`.
+Ce dépôt ne sert plus qu’à rediriger l’ancienne adresse : ne pas le supprimer tant que l’ancien lien circule.
